@@ -1,0 +1,2 @@
+/home/user/Downloads/mobile_app/ai/ai2-main/android/app/.cxx/RelWithDebInfo/5o6i3i4j/armeabi-v7a/CMakeFiles/edit_cache.dir
+/home/user/Downloads/mobile_app/ai/ai2-main/android/app/.cxx/RelWithDebInfo/5o6i3i4j/armeabi-v7a/CMakeFiles/rebuild_cache.dir

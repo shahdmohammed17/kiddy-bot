@@ -1,0 +1,2 @@
+/home/user/Downloads/mobile_app/ai/ai2-main/android/app/.cxx/Debug/615i3f5k/armeabi-v7a/CMakeFiles/edit_cache.dir
+/home/user/Downloads/mobile_app/ai/ai2-main/android/app/.cxx/Debug/615i3f5k/armeabi-v7a/CMakeFiles/rebuild_cache.dir
